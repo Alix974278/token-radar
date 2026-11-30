@@ -1,5 +1,9 @@
 # Pre-Token Radar (token-radar-01)
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Alix974278/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Alix974278/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 A token launch radar built on the sealed DefiLlama snapshot of 2026-11-14 (758 protocols,
 $50M watchlist floor). It ranks **203 pre-token protocols** by implied value and covers the
 house watchlist 40/40.
